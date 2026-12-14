@@ -1,8 +1,8 @@
 {
-  "build": 640,
-  "version": "0.6.4",
-  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.6.4.apk",
-  "notes": "Иконка-логотип, название Streetline Онлайн, без граффити в игре, загрузка новых файлов игры.",
+  "build": 650,
+  "version": "0.6.5",
+  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.6.5.apk",
+  "notes": "Автовход: пароль в профиле лаунчера и «Запомнить». Кнопка-рюкзак (инвентарь) в игре. Новый HUD на сервере.",
   "force": false,
   "androidkeyboard": 1,
   "files": [],
