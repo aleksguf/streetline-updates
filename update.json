@@ -1,8 +1,8 @@
 {
-  "build": 660,
-  "version": "0.6.6",
-  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.6.6.apk",
-  "notes": "Убрано граффити на персонаже. Исправлен автовход. Рюкзак появляется только после входа в игру.",
+  "build": 670,
+  "version": "0.6.7",
+  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.6.7.apk",
+  "notes": "Новый инвентарь с ячейками (больше не вылетает). Заставка загрузки при входе в игру.",
   "force": false,
   "androidkeyboard": 1,
   "files": [],
