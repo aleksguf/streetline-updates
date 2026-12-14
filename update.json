@@ -1,8 +1,8 @@
 {
-  "build": 650,
-  "version": "0.6.5",
-  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.6.5.apk",
-  "notes": "Автовход: пароль в профиле лаунчера и «Запомнить». Кнопка-рюкзак (инвентарь) в игре. Новый HUD на сервере.",
+  "build": 660,
+  "version": "0.6.6",
+  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.6.6.apk",
+  "notes": "Убрано граффити на персонаже. Исправлен автовход. Рюкзак появляется только после входа в игру.",
   "force": false,
   "androidkeyboard": 1,
   "files": [],
