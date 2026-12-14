@@ -1,7 +1,7 @@
 {
   "build": 640,
   "version": "0.6.4",
-  "apk": "https://github.com/aleksguf/streetline-updates/releases/download/v0.6.4/Streetline_0.6.4.apk",
+  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.6.4.apk",
   "notes": "Иконка-логотип, название Streetline Онлайн, без граффити в игре, загрузка новых файлов игры.",
   "force": false,
   "androidkeyboard": 1,
