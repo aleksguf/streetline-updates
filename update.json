@@ -1,8 +1,8 @@
 {
-  "build": 700,
-  "version": "0.7.0",
-  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.7.0.apk",
-  "notes": "Откат: без телефона и нового инвентаря, как в 0.6.6. Исправлен вылет из игры через пару секунд после входа.",
+  "build": 710,
+  "version": "0.7.1",
+  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.7.1.apk",
+  "notes": "Ввод ника и пароля: поле теперь видно над клавиатурой.",
   "force": false,
   "androidkeyboard": 1,
   "files": [],
