@@ -1,8 +1,8 @@
 {
-  "build": 680,
-  "version": "0.6.8",
-  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.6.8.apk",
-  "notes": "Новый инвентарь: персонаж, надетые вещи, сумка с вкладками, быстрый доступ. Заставка загрузки.",
+  "build": 690,
+  "version": "0.6.9",
+  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.6.9.apk",
+  "notes": "Телефон: кнопка под рюкзаком (звонки, SMS, GPS, объявления). Инвентарь в фиолетовом стиле.",
   "force": false,
   "androidkeyboard": 1,
   "files": [],
