@@ -1,8 +1,8 @@
 {
-  "build": 720,
-  "version": "0.7.2",
-  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.7.2.apk",
-  "notes": "Новый вокзал Unity Station. Дальше обновления игры приходят без нового APK - скачиваются только изменения.",
+  "build": 730,
+  "version": "0.7.3",
+  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.7.3.apk",
+  "notes": "Обновлённый вокзал Unity Station: кассы, магазины, кафе, зал ожидания. Обновление игры скачается само (около 14 МБ).",
   "force": false,
   "androidkeyboard": 1,
   "files": [],
@@ -11,13 +11,19 @@
     {
       "path": "texdb/gta3.img",
       "kind": "bin",
-      "patch_size": 13977652,
-      "patch_sha256": "9d8b1cd23ec6e244300064aae7105343789fea29a48a682fe6b72edbf40147ed",
+      "patch_size": 14009396,
+      "patch_sha256": "ec6a95d68d564e67ecf59141c51c27dd25485d9fcbc259d3e25900e6df1c83a7",
       "base_size": 283521024,
-      "size": 297494528,
-      "sha256": "c6d83688ef9d3e662be5070283b410bbc170773eb59ba66ca756b305f067d8bd",
+      "size": 297529344,
+      "sha256": "9a4e48d63e675935cdb17e359cb31aacc18fc6ff105c001b6a9177236127f0e7",
       "base_sha256": "103902ea06b479b146d54255e7a8f949b162d790f3de81c67f6c67ea07f34a3f",
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station/gta3.img.slp"
+      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station-v3/gta3.img.slp",
+      "base_alt": [
+        {
+          "size": 297494528,
+          "sha256": "c6d83688ef9d3e662be5070283b410bbc170773eb59ba66ca756b305f067d8bd"
+        }
+      ]
     },
     {
       "path": "texdb/gta3/gta3.dxt.dat",
