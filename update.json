@@ -1,7 +1,7 @@
 {
-  "build": 800,
-  "version": "0.8.0",
-  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.8.0.apk",
+  "build": 810,
+  "version": "0.8.1",
+  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.8.1.apk",
   "notes": "Обязательное обновление. Исправлен вылет игры после обновления карты.",
   "force": true,
   "androidkeyboard": 1,
