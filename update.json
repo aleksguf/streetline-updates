@@ -1,8 +1,8 @@
 {
-  "build": 770,
-  "version": "0.7.7",
-  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.7.7.apk",
-  "notes": "Обязательное обновление. Вместо «Играть» появляется «Обновить» с размером загрузки: пока обновление не скачано и не установлено, вход на сервер закрыт. Исправлена установка обновлений игры (новый вокзал). Экран загрузки при входе.",
+  "build": 780,
+  "version": "0.7.8",
+  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.7.8.apk",
+  "notes": "Обязательное обновление. Исправлен вылет при входе в игру: вокзал временно возвращён к обычному. На кнопке видно, что делает лаунчер; «Обновить» показывает размер загрузки.",
   "force": true,
   "androidkeyboard": 1,
   "files": [],
@@ -11,47 +11,46 @@
     {
       "path": "texdb/gta3.img",
       "kind": "bin",
-      "patch_size": 14009396,
-      "patch_sha256": "ec6a95d68d564e67ecf59141c51c27dd25485d9fcbc259d3e25900e6df1c83a7",
-      "base_size": 283521024,
-      "size": 297529344,
-      "sha256": "9a4e48d63e675935cdb17e359cb31aacc18fc6ff105c001b6a9177236127f0e7",
-      "base_sha256": "103902ea06b479b146d54255e7a8f949b162d790f3de81c67f6c67ea07f34a3f",
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station-v3/gta3.img.slp",
+      "base_size": 297529344,
+      "base_sha256": "9a4e48d63e675935cdb17e359cb31aacc18fc6ff105c001b6a9177236127f0e7",
       "base_alt": [
         {
           "size": 297494528,
           "sha256": "c6d83688ef9d3e662be5070283b410bbc170773eb59ba66ca756b305f067d8bd"
         }
-      ]
+      ],
+      "size": 283521024,
+      "sha256": "103902ea06b479b146d54255e7a8f949b162d790f3de81c67f6c67ea07f34a3f",
+      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-station/gta3.img.slp",
+      "patch_size": 1064,
+      "patch_sha256": "f5713c7fabdd4c84c4784c73e2d1e1b23352c525cb96f0cba73eaa9753b01d4a"
     },
     {
       "path": "texdb/gta3/gta3.dxt.dat",
       "kind": "bin",
-      "patch_size": 36924,
-      "patch_sha256": "8bd597e896434d686125a2426e3c8ade5be44e1495f600ba91be3c49864488dd",
-      "base_size": 185311596,
-      "size": 185348492,
-      "sha256": "5362562c206e32dcb350e6db94f92ceffda9d4ba0aec52b66de695f12876893f",
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station/gta3.dxt.dat.slp"
+      "base_size": 185348492,
+      "size": 185311596,
+      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-station/gta3.dxt.dat.slp",
+      "patch_size": 16,
+      "patch_sha256": "84855f82d457dbabc5502d3971885675244123e89e06aceda46dae9255018840"
     },
     {
       "path": "texdb/gta3/gta3.dxt.toc",
       "kind": "bin",
-      "patch_size": 49820,
-      "patch_sha256": "6b06e7aac3fb7b984d6be3e9347705298baff35eba212dc6dd738e76935b2e8e",
-      "base_size": 49784,
-      "size": 49792,
-      "sha256": "4d440c6d4c716d1f76a106d89119df989e80d7eda82b2cbff101fbfd959a25a5",
-      "base_sha256": "9ad37202e0b1e561a1d55043f5f63b5a3583ec8c10da6bcc040eecdd01464e22",
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station/gta3.dxt.toc.slp"
+      "base_size": 49792,
+      "base_sha256": "4d440c6d4c716d1f76a106d89119df989e80d7eda82b2cbff101fbfd959a25a5",
+      "size": 49784,
+      "sha256": "9ad37202e0b1e561a1d55043f5f63b5a3583ec8c10da6bcc040eecdd01464e22",
+      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-station/gta3.dxt.toc.slp",
+      "patch_size": 672,
+      "patch_sha256": "3eb5af72ca11465727cbd871ad60175d6bca8be4f2498b9fa460d59e0fe1c450"
     },
     {
       "path": "texdb/gta3/gta3.txt",
-      "kind": "lines",
+      "kind": "unlines",
+      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-station/gta3.txt.slp",
       "patch_size": 170,
-      "patch_sha256": "069663a0e907a07ad6eef37a42f8a9e3489a82dc270e693be4724e3717b680e5",
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station/gta3.txt.slp"
+      "patch_sha256": "069663a0e907a07ad6eef37a42f8a9e3489a82dc270e693be4724e3717b680e5"
     }
   ]
 }
