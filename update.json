@@ -1,8 +1,8 @@
 {
-  "build": 730,
-  "version": "0.7.3",
-  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.7.3.apk",
-  "notes": "Обновлённый вокзал Unity Station: кассы, магазины, кафе, зал ожидания. Обновление игры скачается само (около 14 МБ).",
+  "build": 740,
+  "version": "0.7.4",
+  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.7.4.apk",
+  "notes": "Клавиатура в игре теперь поверх картинки: игра больше не поднимается. Сообщение в игре, установлено ли обновление вокзала.",
   "force": false,
   "androidkeyboard": 1,
   "files": [],
