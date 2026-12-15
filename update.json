@@ -268,10 +268,20 @@
     },
     {
       "path": "data/maps/LA/LAs.ide",
-      "kind": "lines",
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station-v4/LAs.ide.slp",
-      "patch_size": 1366,
-      "patch_sha256": "8c345c1f1655443eabf18eed661a04051ea063ae2e90aab3ed89a3ad80f3abb6"
+      "kind": "bin",
+      "base_size": 12575,
+      "base_sha256": "c5873baebb10ea25d1c6067f4f83316af22109722efe1f88a0e4d21e3e834164",
+      "base_alt": [
+        {
+          "size": 13912,
+          "sha256": "fc315c9e0961b781b76438182e0082c4584ec1772ca296bab3fec18346b55174"
+        }
+      ],
+      "size": 13968,
+      "sha256": "700cdf8a185e053d4e48f6a72fea0296f6ff671b4465e501507b90cb43886813",
+      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station-v6/LAs.ide.slp",
+      "patch_size": 4268,
+      "patch_sha256": "79e66ce38852a9d3dd894493b079ba9cd17b43c6b9395e21660af5f00745c9f2"
     },
     {
       "path": "data/maps/LA/LAs.ipl",
