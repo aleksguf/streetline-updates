@@ -1,237 +1,525 @@
 {
-  "build": 810,
-  "version": "0.8.1",
-  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.8.1.apk",
-  "notes": "Обязательное обновление. Исправлен вылет игры после обновления карты.",
-  "force": true,
-  "androidkeyboard": 1,
-  "files": [],
-  "delete": [],
-  "patches": [
+ "build": 810,
+ "version": "0.8.1",
+ "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.8.1.apk",
+ "notes": "Обязательное обновление. Исправлен вылет игры после обновления карты.",
+ "force": true,
+ "androidkeyboard": 1,
+ "files": [],
+ "delete": [],
+ "patches": [
+  {
+   "path": "texdb/gta3.img",
+   "kind": "bin",
+   "base_size": 297529344,
+   "base_sha256": "9a4e48d63e675935cdb17e359cb31aacc18fc6ff105c001b6a9177236127f0e7",
+   "base_alt": [
     {
-      "path": "texdb/gta3.img",
-      "kind": "bin",
-      "base_size": 297529344,
-      "base_sha256": "9a4e48d63e675935cdb17e359cb31aacc18fc6ff105c001b6a9177236127f0e7",
-      "base_alt": [
-        {
-          "size": 297494528,
-          "sha256": "c6d83688ef9d3e662be5070283b410bbc170773eb59ba66ca756b305f067d8bd"
-        },
-        {
-          "size": 297816064,
-          "sha256": "823f93733564b7a08f703ef20485afc6d35200e7306e46bd09779a3bc0f06a41"
-        },
-        {
-          "size": 297818112,
-          "sha256": "0fb95a90419b2c909ff0a9306748bcfe04102a155d0ec83ad2b1307c4351eb81"
-        },
-        {
-          "size": 298160128,
-          "sha256": "58fde96996d0eecbcf7f7533811cf55836d740c134e97191869c5adaa83c20b7"
-        },
-        {
-          "size": 298162176,
-          "sha256": "04b7443ede191657554a42117f0f290b261ee372dfb3a8474aa467d143d86000"
-        }
-      ],
-      "size": 283521024,
-      "sha256": "103902ea06b479b146d54255e7a8f949b162d790f3de81c67f6c67ea07f34a3f",
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/img.slp",
-      "patch_size": 9792,
-      "patch_sha256": "46c502542f304c7797d8fbf475c37f2a78d3dfb41cd5e8bd84aec8980ad0b0b5"
+     "size": 297494528,
+     "sha256": "c6d83688ef9d3e662be5070283b410bbc170773eb59ba66ca756b305f067d8bd"
     },
     {
-      "path": "texdb/gta3/gta3.dxt.dat",
-      "kind": "bin",
-      "base_size": 185546900,
-      "size": 185311596,
-      "base_alt": [
-        {
-          "size": 185530670,
-          "sha256": ""
-        },
-        {
-          "size": 185348492,
-          "sha256": ""
-        }
-      ],
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/dat.slp",
-      "patch_size": 392,
-      "patch_sha256": "4c309606587e206573e7f299cdf419de16e7417a5c32733f41d27bbd329fd706"
+     "size": 297816064,
+     "sha256": "823f93733564b7a08f703ef20485afc6d35200e7306e46bd09779a3bc0f06a41"
     },
     {
-      "path": "texdb/gta3/gta3.dxt.toc",
-      "kind": "bin",
-      "base_size": 49820,
-      "size": 49784,
-      "base_alt": [
-        {
-          "size": 49824,
-          "sha256": "e4c6787faf29204c4ca7335812f17177ab5dc01c1defbff3522c6b085ad765bd"
-        },
-        {
-          "size": 49792,
-          "sha256": "4d440c6d4c716d1f76a106d89119df989e80d7eda82b2cbff101fbfd959a25a5"
-        }
-      ],
-      "base_sha256": "eed1741010f2f79dff14737a7ba6811b699f51a4b51b26fe689ac4057d0328ff",
-      "sha256": "9ad37202e0b1e561a1d55043f5f63b5a3583ec8c10da6bcc040eecdd01464e22",
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/toc.slp",
-      "patch_size": 672,
-      "patch_sha256": "3eb5af72ca11465727cbd871ad60175d6bca8be4f2498b9fa460d59e0fe1c450"
+     "size": 297818112,
+     "sha256": "0fb95a90419b2c909ff0a9306748bcfe04102a155d0ec83ad2b1307c4351eb81"
     },
     {
-      "path": "texdb/gta3/gta3.dxt.tmb",
-      "kind": "bin",
-      "base_size": 526058,
-      "size": 525340,
-      "base_alt": [
-        {
-          "size": 525932,
-          "sha256": ""
-        }
-      ],
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/tmb.slp",
-      "patch_size": 56,
-      "patch_sha256": "f61a7071dc70bbbb0dededd5c91700b0f156b786e9cdc25b9971abc07c8d429e"
+     "size": 298160128,
+     "sha256": "58fde96996d0eecbcf7f7533811cf55836d740c134e97191869c5adaa83c20b7"
     },
     {
-      "path": "texdb/gta3/gta3.etc.dat",
-      "kind": "bin",
-      "base_size": 185546900,
-      "size": 185311596,
-      "base_alt": [
-        {
-          "size": 185530670,
-          "sha256": ""
-        }
-      ],
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/dat.slp",
-      "patch_size": 392,
-      "patch_sha256": "4c309606587e206573e7f299cdf419de16e7417a5c32733f41d27bbd329fd706"
-    },
-    {
-      "path": "texdb/gta3/gta3.etc.toc",
-      "kind": "bin",
-      "base_size": 49820,
-      "size": 49784,
-      "base_alt": [
-        {
-          "size": 49824,
-          "sha256": "e4c6787faf29204c4ca7335812f17177ab5dc01c1defbff3522c6b085ad765bd"
-        }
-      ],
-      "base_sha256": "eed1741010f2f79dff14737a7ba6811b699f51a4b51b26fe689ac4057d0328ff",
-      "sha256": "9ad37202e0b1e561a1d55043f5f63b5a3583ec8c10da6bcc040eecdd01464e22",
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/toc.slp",
-      "patch_size": 672,
-      "patch_sha256": "3eb5af72ca11465727cbd871ad60175d6bca8be4f2498b9fa460d59e0fe1c450"
-    },
-    {
-      "path": "texdb/gta3/gta3.etc.tmb",
-      "kind": "bin",
-      "base_size": 526058,
-      "size": 525340,
-      "base_alt": [
-        {
-          "size": 525932,
-          "sha256": ""
-        }
-      ],
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/tmb.slp",
-      "patch_size": 56,
-      "patch_sha256": "f61a7071dc70bbbb0dededd5c91700b0f156b786e9cdc25b9971abc07c8d429e"
-    },
-    {
-      "path": "texdb/gta3/gta3.pvr.dat",
-      "kind": "bin",
-      "base_size": 185546900,
-      "size": 185311596,
-      "base_alt": [
-        {
-          "size": 185530670,
-          "sha256": ""
-        }
-      ],
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/dat.slp",
-      "patch_size": 392,
-      "patch_sha256": "4c309606587e206573e7f299cdf419de16e7417a5c32733f41d27bbd329fd706"
-    },
-    {
-      "path": "texdb/gta3/gta3.pvr.toc",
-      "kind": "bin",
-      "base_size": 49820,
-      "size": 49784,
-      "base_alt": [
-        {
-          "size": 49824,
-          "sha256": "e4c6787faf29204c4ca7335812f17177ab5dc01c1defbff3522c6b085ad765bd"
-        }
-      ],
-      "base_sha256": "eed1741010f2f79dff14737a7ba6811b699f51a4b51b26fe689ac4057d0328ff",
-      "sha256": "9ad37202e0b1e561a1d55043f5f63b5a3583ec8c10da6bcc040eecdd01464e22",
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/toc.slp",
-      "patch_size": 672,
-      "patch_sha256": "3eb5af72ca11465727cbd871ad60175d6bca8be4f2498b9fa460d59e0fe1c450"
-    },
-    {
-      "path": "texdb/gta3/gta3.pvr.tmb",
-      "kind": "bin",
-      "base_size": 526058,
-      "size": 525340,
-      "base_alt": [
-        {
-          "size": 525932,
-          "sha256": ""
-        }
-      ],
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/tmb.slp",
-      "patch_size": 56,
-      "patch_sha256": "f61a7071dc70bbbb0dededd5c91700b0f156b786e9cdc25b9971abc07c8d429e"
-    },
-    {
-      "path": "texdb/gta3/gta3.txt",
-      "kind": "unlines",
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/txt.slp",
-      "patch_size": 646,
-      "patch_sha256": "d8bf359b9e81da0d93aebc10e299e9486b8b9277b6dfeb5365f53ea97543ae36"
-    },
-    {
-      "path": "texdb/gta3/gta3.txt",
-      "kind": "unlines",
-      "patch_size": 170,
-      "patch_sha256": "069663a0e907a07ad6eef37a42f8a9e3489a82dc270e693be4724e3717b680e5",
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-station/gta3.txt.slp"
-    },
-    {
-      "path": "data/maps/LA/LAs.ide",
-      "kind": "bin",
-      "base_size": 13912,
-      "base_sha256": "fc315c9e0961b781b76438182e0082c4584ec1772ca296bab3fec18346b55174",
-      "base_alt": [
-        {
-          "size": 13968,
-          "sha256": "700cdf8a185e053d4e48f6a72fea0296f6ff671b4465e501507b90cb43886813"
-        }
-      ],
-      "size": 12575,
-      "sha256": "c5873baebb10ea25d1c6067f4f83316af22109722efe1f88a0e4d21e3e834164",
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/ide.slp",
-      "patch_size": 2875,
-      "patch_sha256": "9d879cb5a573e18a2f1680dcdd47dcea3fc56b310161589a416d20ede5b462a3"
-    },
-    {
-      "path": "data/maps/LA/LAs.ipl",
-      "kind": "bin",
-      "base_size": 24615,
-      "base_sha256": "01ee202ab9f84c1c59678553774297003b4fe1b544c31caab2247b949fd3f2ee",
-      "size": 22414,
-      "sha256": "70d0b22da567a271ed9658675378bdbc14adda507ba59f58a280375d98d0211a",
-      "patch_size": 426,
-      "patch_sha256": "9de7217b779aeaa0b3ada33238fb07099cf5c966bb76752a12a2a726ad2a5321",
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-v4/LAs.ipl.slp"
+     "size": 298162176,
+     "sha256": "04b7443ede191657554a42117f0f290b261ee372dfb3a8474aa467d143d86000"
     }
-  ],
-  "testers": []
+   ],
+   "size": 283521024,
+   "sha256": "103902ea06b479b146d54255e7a8f949b162d790f3de81c67f6c67ea07f34a3f",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/img.slp",
+   "patch_size": 9792,
+   "patch_sha256": "46c502542f304c7797d8fbf475c37f2a78d3dfb41cd5e8bd84aec8980ad0b0b5"
+  },
+  {
+   "path": "texdb/gta3/gta3.dxt.dat",
+   "kind": "bin",
+   "base_size": 185546900,
+   "size": 185311596,
+   "base_alt": [
+    {
+     "size": 185530670,
+     "sha256": ""
+    },
+    {
+     "size": 185348492,
+     "sha256": ""
+    }
+   ],
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/dat.slp",
+   "patch_size": 392,
+   "patch_sha256": "4c309606587e206573e7f299cdf419de16e7417a5c32733f41d27bbd329fd706"
+  },
+  {
+   "path": "texdb/gta3/gta3.dxt.toc",
+   "kind": "bin",
+   "base_size": 49820,
+   "size": 49784,
+   "base_alt": [
+    {
+     "size": 49824,
+     "sha256": "e4c6787faf29204c4ca7335812f17177ab5dc01c1defbff3522c6b085ad765bd"
+    },
+    {
+     "size": 49792,
+     "sha256": "4d440c6d4c716d1f76a106d89119df989e80d7eda82b2cbff101fbfd959a25a5"
+    }
+   ],
+   "base_sha256": "eed1741010f2f79dff14737a7ba6811b699f51a4b51b26fe689ac4057d0328ff",
+   "sha256": "9ad37202e0b1e561a1d55043f5f63b5a3583ec8c10da6bcc040eecdd01464e22",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/toc.slp",
+   "patch_size": 672,
+   "patch_sha256": "3eb5af72ca11465727cbd871ad60175d6bca8be4f2498b9fa460d59e0fe1c450"
+  },
+  {
+   "path": "texdb/gta3/gta3.dxt.tmb",
+   "kind": "bin",
+   "base_size": 526058,
+   "size": 525340,
+   "base_alt": [
+    {
+     "size": 525932,
+     "sha256": ""
+    }
+   ],
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/tmb.slp",
+   "patch_size": 56,
+   "patch_sha256": "f61a7071dc70bbbb0dededd5c91700b0f156b786e9cdc25b9971abc07c8d429e"
+  },
+  {
+   "path": "texdb/gta3/gta3.etc.dat",
+   "kind": "bin",
+   "base_size": 185546900,
+   "size": 185311596,
+   "base_alt": [
+    {
+     "size": 185530670,
+     "sha256": ""
+    }
+   ],
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/dat.slp",
+   "patch_size": 392,
+   "patch_sha256": "4c309606587e206573e7f299cdf419de16e7417a5c32733f41d27bbd329fd706"
+  },
+  {
+   "path": "texdb/gta3/gta3.etc.toc",
+   "kind": "bin",
+   "base_size": 49820,
+   "size": 49784,
+   "base_alt": [
+    {
+     "size": 49824,
+     "sha256": "e4c6787faf29204c4ca7335812f17177ab5dc01c1defbff3522c6b085ad765bd"
+    }
+   ],
+   "base_sha256": "eed1741010f2f79dff14737a7ba6811b699f51a4b51b26fe689ac4057d0328ff",
+   "sha256": "9ad37202e0b1e561a1d55043f5f63b5a3583ec8c10da6bcc040eecdd01464e22",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/toc.slp",
+   "patch_size": 672,
+   "patch_sha256": "3eb5af72ca11465727cbd871ad60175d6bca8be4f2498b9fa460d59e0fe1c450"
+  },
+  {
+   "path": "texdb/gta3/gta3.etc.tmb",
+   "kind": "bin",
+   "base_size": 526058,
+   "size": 525340,
+   "base_alt": [
+    {
+     "size": 525932,
+     "sha256": ""
+    }
+   ],
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/tmb.slp",
+   "patch_size": 56,
+   "patch_sha256": "f61a7071dc70bbbb0dededd5c91700b0f156b786e9cdc25b9971abc07c8d429e"
+  },
+  {
+   "path": "texdb/gta3/gta3.pvr.dat",
+   "kind": "bin",
+   "base_size": 185546900,
+   "size": 185311596,
+   "base_alt": [
+    {
+     "size": 185530670,
+     "sha256": ""
+    }
+   ],
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/dat.slp",
+   "patch_size": 392,
+   "patch_sha256": "4c309606587e206573e7f299cdf419de16e7417a5c32733f41d27bbd329fd706"
+  },
+  {
+   "path": "texdb/gta3/gta3.pvr.toc",
+   "kind": "bin",
+   "base_size": 49820,
+   "size": 49784,
+   "base_alt": [
+    {
+     "size": 49824,
+     "sha256": "e4c6787faf29204c4ca7335812f17177ab5dc01c1defbff3522c6b085ad765bd"
+    }
+   ],
+   "base_sha256": "eed1741010f2f79dff14737a7ba6811b699f51a4b51b26fe689ac4057d0328ff",
+   "sha256": "9ad37202e0b1e561a1d55043f5f63b5a3583ec8c10da6bcc040eecdd01464e22",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/toc.slp",
+   "patch_size": 672,
+   "patch_sha256": "3eb5af72ca11465727cbd871ad60175d6bca8be4f2498b9fa460d59e0fe1c450"
+  },
+  {
+   "path": "texdb/gta3/gta3.pvr.tmb",
+   "kind": "bin",
+   "base_size": 526058,
+   "size": 525340,
+   "base_alt": [
+    {
+     "size": 525932,
+     "sha256": ""
+    }
+   ],
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/tmb.slp",
+   "patch_size": 56,
+   "patch_sha256": "f61a7071dc70bbbb0dededd5c91700b0f156b786e9cdc25b9971abc07c8d429e"
+  },
+  {
+   "path": "texdb/gta3/gta3.txt",
+   "kind": "unlines",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/txt.slp",
+   "patch_size": 646,
+   "patch_sha256": "d8bf359b9e81da0d93aebc10e299e9486b8b9277b6dfeb5365f53ea97543ae36"
+  },
+  {
+   "path": "texdb/gta3/gta3.txt",
+   "kind": "unlines",
+   "patch_size": 170,
+   "patch_sha256": "069663a0e907a07ad6eef37a42f8a9e3489a82dc270e693be4724e3717b680e5",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-station/gta3.txt.slp"
+  },
+  {
+   "path": "data/maps/LA/LAs.ide",
+   "kind": "bin",
+   "base_size": 13912,
+   "base_sha256": "fc315c9e0961b781b76438182e0082c4584ec1772ca296bab3fec18346b55174",
+   "base_alt": [
+    {
+     "size": 13968,
+     "sha256": "700cdf8a185e053d4e48f6a72fea0296f6ff671b4465e501507b90cb43886813"
+    }
+   ],
+   "size": 12575,
+   "sha256": "c5873baebb10ea25d1c6067f4f83316af22109722efe1f88a0e4d21e3e834164",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/ide.slp",
+   "patch_size": 2875,
+   "patch_sha256": "9d879cb5a573e18a2f1680dcdd47dcea3fc56b310161589a416d20ede5b462a3"
+  },
+  {
+   "path": "data/maps/LA/LAs.ipl",
+   "kind": "bin",
+   "base_size": 24615,
+   "base_sha256": "01ee202ab9f84c1c59678553774297003b4fe1b544c31caab2247b949fd3f2ee",
+   "size": 22414,
+   "sha256": "70d0b22da567a271ed9658675378bdbc14adda507ba59f58a280375d98d0211a",
+   "patch_size": 426,
+   "patch_sha256": "9de7217b779aeaa0b3ada33238fb07099cf5c966bb76752a12a2a726ad2a5321",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-v4/LAs.ipl.slp"
+  }
+ ],
+ "testers": [
+  "Black_Moon"
+ ],
+ "test_patches": [
+  {
+   "path": "texdb/gta3.img",
+   "kind": "bin",
+   "base_size": 283521024,
+   "base_sha256": "103902ea06b479b146d54255e7a8f949b162d790f3de81c67f6c67ea07f34a3f",
+   "base_alt": [
+    {
+     "size": 297529344,
+     "sha256": "9a4e48d63e675935cdb17e359cb31aacc18fc6ff105c001b6a9177236127f0e7"
+    },
+    {
+     "size": 297494528,
+     "sha256": "c6d83688ef9d3e662be5070283b410bbc170773eb59ba66ca756b305f067d8bd"
+    },
+    {
+     "size": 297816064,
+     "sha256": "823f93733564b7a08f703ef20485afc6d35200e7306e46bd09779a3bc0f06a41"
+    },
+    {
+     "size": 297818112,
+     "sha256": "0fb95a90419b2c909ff0a9306748bcfe04102a155d0ec83ad2b1307c4351eb81"
+    },
+    {
+     "size": 298160128,
+     "sha256": "58fde96996d0eecbcf7f7533811cf55836d740c134e97191869c5adaa83c20b7"
+    },
+    {
+     "size": 298162176,
+     "sha256": "04b7443ede191657554a42117f0f290b261ee372dfb3a8474aa467d143d86000"
+    }
+   ],
+   "size": 290131968,
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/img.slp",
+   "patch_size": 6629464,
+   "patch_sha256": "ec7db91d5121058d87cddd12f9c44c3655ac4ede6aeafccc2bb4943f4f444bdb"
+  },
+  {
+   "path": "texdb/gta3/gta3.dxt.dat",
+   "kind": "bin",
+   "base_size": 185311596,
+   "base_alt": [
+    {
+     "size": 185546900,
+     "sha256": ""
+    },
+    {
+     "size": 185530670,
+     "sha256": ""
+    }
+   ],
+   "size": 188062402,
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/dat.slp",
+   "patch_size": 2751198,
+   "patch_sha256": "e2828aa99637b6a9f5e1415a2822280c39f79954e095c214505da8484ae60301"
+  },
+  {
+   "path": "texdb/gta3/gta3.dxt.toc",
+   "kind": "bin",
+   "base_size": 49784,
+   "base_alt": [
+    {
+     "size": 49820,
+     "sha256": ""
+    },
+    {
+     "size": 49824,
+     "sha256": ""
+    }
+   ],
+   "size": 49848,
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/toc.slp",
+   "patch_size": 736,
+   "patch_sha256": "13613647662f7f235a190e709eed32f59147df2f0826077f58560bf703d06055"
+  },
+  {
+   "path": "texdb/gta3/gta3.dxt.tmb",
+   "kind": "bin",
+   "base_size": 525340,
+   "base_alt": [
+    {
+     "size": 526058,
+     "sha256": ""
+    },
+    {
+     "size": 525932,
+     "sha256": ""
+    }
+   ],
+   "size": 526080,
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/tmb.slp",
+   "patch_size": 796,
+   "patch_sha256": "9f812294efffe9536af011d51d8fa86d3e3e133f4e73d7e68bf8a4dedbb6f74b"
+  },
+  {
+   "path": "texdb/gta3/gta3.etc.dat",
+   "kind": "bin",
+   "base_size": 185311596,
+   "base_alt": [
+    {
+     "size": 185546900,
+     "sha256": ""
+    },
+    {
+     "size": 185530670,
+     "sha256": ""
+    }
+   ],
+   "size": 188062402,
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/dat.slp",
+   "patch_size": 2751198,
+   "patch_sha256": "e2828aa99637b6a9f5e1415a2822280c39f79954e095c214505da8484ae60301"
+  },
+  {
+   "path": "texdb/gta3/gta3.etc.toc",
+   "kind": "bin",
+   "base_size": 49784,
+   "base_alt": [
+    {
+     "size": 49820,
+     "sha256": ""
+    },
+    {
+     "size": 49824,
+     "sha256": ""
+    }
+   ],
+   "size": 49848,
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/toc.slp",
+   "patch_size": 736,
+   "patch_sha256": "13613647662f7f235a190e709eed32f59147df2f0826077f58560bf703d06055"
+  },
+  {
+   "path": "texdb/gta3/gta3.etc.tmb",
+   "kind": "bin",
+   "base_size": 525340,
+   "base_alt": [
+    {
+     "size": 526058,
+     "sha256": ""
+    },
+    {
+     "size": 525932,
+     "sha256": ""
+    }
+   ],
+   "size": 526080,
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/tmb.slp",
+   "patch_size": 796,
+   "patch_sha256": "9f812294efffe9536af011d51d8fa86d3e3e133f4e73d7e68bf8a4dedbb6f74b"
+  },
+  {
+   "path": "texdb/gta3/gta3.pvr.dat",
+   "kind": "bin",
+   "base_size": 185311596,
+   "base_alt": [
+    {
+     "size": 185546900,
+     "sha256": ""
+    },
+    {
+     "size": 185530670,
+     "sha256": ""
+    }
+   ],
+   "size": 188062402,
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/dat.slp",
+   "patch_size": 2751198,
+   "patch_sha256": "e2828aa99637b6a9f5e1415a2822280c39f79954e095c214505da8484ae60301"
+  },
+  {
+   "path": "texdb/gta3/gta3.pvr.toc",
+   "kind": "bin",
+   "base_size": 49784,
+   "base_alt": [
+    {
+     "size": 49820,
+     "sha256": ""
+    },
+    {
+     "size": 49824,
+     "sha256": ""
+    }
+   ],
+   "size": 49848,
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/toc.slp",
+   "patch_size": 736,
+   "patch_sha256": "13613647662f7f235a190e709eed32f59147df2f0826077f58560bf703d06055"
+  },
+  {
+   "path": "texdb/gta3/gta3.pvr.tmb",
+   "kind": "bin",
+   "base_size": 525340,
+   "base_alt": [
+    {
+     "size": 526058,
+     "sha256": ""
+    },
+    {
+     "size": 525932,
+     "sha256": ""
+    }
+   ],
+   "size": 526080,
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/tmb.slp",
+   "patch_size": 796,
+   "patch_sha256": "9f812294efffe9536af011d51d8fa86d3e3e133f4e73d7e68bf8a4dedbb6f74b"
+  },
+  {
+   "path": "texdb/gta3/gta3.txt",
+   "kind": "unlines",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/txt.slp",
+   "patch_size": 646,
+   "patch_sha256": "d8bf359b9e81da0d93aebc10e299e9486b8b9277b6dfeb5365f53ea97543ae36"
+  },
+  {
+   "path": "texdb/gta3/gta3.txt",
+   "kind": "unlines",
+   "patch_size": 170,
+   "patch_sha256": "069663a0e907a07ad6eef37a42f8a9e3489a82dc270e693be4724e3717b680e5",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-station/gta3.txt.slp"
+  },
+  {
+   "path": "data/maps/LA/LAs.ide",
+   "kind": "bin",
+   "base_size": 13912,
+   "base_sha256": "fc315c9e0961b781b76438182e0082c4584ec1772ca296bab3fec18346b55174",
+   "base_alt": [
+    {
+     "size": 13968,
+     "sha256": "700cdf8a185e053d4e48f6a72fea0296f6ff671b4465e501507b90cb43886813"
+    }
+   ],
+   "size": 12575,
+   "sha256": "c5873baebb10ea25d1c6067f4f83316af22109722efe1f88a0e4d21e3e834164",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-all/ide.slp",
+   "patch_size": 2875,
+   "patch_sha256": "9d879cb5a573e18a2f1680dcdd47dcea3fc56b310161589a416d20ede5b462a3"
+  },
+  {
+   "path": "data/maps/LA/LAs.ipl",
+   "kind": "bin",
+   "base_size": 24615,
+   "base_sha256": "01ee202ab9f84c1c59678553774297003b4fe1b544c31caab2247b949fd3f2ee",
+   "size": 22414,
+   "sha256": "70d0b22da567a271ed9658675378bdbc14adda507ba59f58a280375d98d0211a",
+   "patch_size": 426,
+   "patch_sha256": "9de7217b779aeaa0b3ada33238fb07099cf5c966bb76752a12a2a726ad2a5321",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-v4/LAs.ipl.slp"
+  },
+  {
+   "path": "texdb/gta3/gta3.txt",
+   "kind": "lines",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/txt.slp",
+   "patch_size": 1038,
+   "patch_sha256": "0a6e94107fcb1c76625269d020c7cf4ac8078e63b703a01a0eb093d7c506d4f7"
+  },
+  {
+   "path": "data/maps/LA/LAe.ide",
+   "kind": "lines",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/ide.slp",
+   "patch_size": 947,
+   "patch_sha256": "1b470e6809bd08c998025427eaf32dda56196aa585e0731c5af9928e793333f6"
+  },
+  {
+   "path": "data/maps/LA/LAe.ipl",
+   "kind": "unlines",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/enex.slp",
+   "patch_size": 139,
+   "patch_sha256": "283c23275f23a16e6b84299f4927137fbffca767193a78aa8e04352d76900571"
+  },
+  {
+   "path": "data/maps/LA/LAe.ipl",
+   "kind": "lines",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/ipl.slp",
+   "patch_size": 1695,
+   "patch_sha256": "c71b27688d10e9ed7989105c1719d6ed1f9c99136f5df94d8e5e819f7b7f70ba"
+  },
+  {
+   "path": "data/maps/occluLA.ipl",
+   "kind": "unlines",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/occlu.slp",
+   "patch_size": 98,
+   "patch_sha256": "25e0214c8fa82a626f74941e3bd2da58e0da44c3e8c44cedde4ce11a5c25dcd0"
+  }
+ ]
 }
