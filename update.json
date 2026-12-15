@@ -104,13 +104,17 @@
         {
           "size": 297818112,
           "sha256": "0fb95a90419b2c909ff0a9306748bcfe04102a155d0ec83ad2b1307c4351eb81"
+        },
+        {
+          "size": 298160128,
+          "sha256": "58fde96996d0eecbcf7f7533811cf55836d740c134e97191869c5adaa83c20b7"
         }
       ],
-      "size": 298160128,
-      "sha256": "58fde96996d0eecbcf7f7533811cf55836d740c134e97191869c5adaa83c20b7",
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station-v6/gta3.img.slp",
-      "patch_size": 14648908,
-      "patch_sha256": "ea01175f4baaeb89310f5b873dfbe6d8f794a8279b3dcb487b22c77014324910"
+      "size": 298162176,
+      "sha256": "04b7443ede191657554a42117f0f290b261ee372dfb3a8474aa467d143d86000",
+      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station-v7/gta3.img.slp",
+      "patch_size": 14650956,
+      "patch_sha256": "46538d8c328c54c9845798907a2359ef3f1a6f6cb0d99af60c1dd2b2b24b130c"
     },
     {
       "path": "texdb/gta3/gta3.dxt.dat",
