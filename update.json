@@ -1,8 +1,8 @@
 {
-  "build": 790,
-  "version": "0.7.9",
-  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.7.9.apk",
-  "notes": "Обязательное обновление. Если игра вылетит, лаунчер покажет отчёт о вылете — его можно отправить разработчику.",
+  "build": 800,
+  "version": "0.8.0",
+  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.8.0.apk",
+  "notes": "Обязательное обновление. Исправлен вылет игры после обновления карты.",
   "force": true,
   "androidkeyboard": 1,
   "files": [],
