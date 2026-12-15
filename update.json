@@ -266,12 +266,16 @@
     {
      "size": 298162176,
      "sha256": "04b7443ede191657554a42117f0f290b261ee372dfb3a8474aa467d143d86000"
+    },
+    {
+     "size": 290131968,
+     "sha256": "ed953ea2fd38b048c3f8914e3d949e8f52cc449467cb5e8c3794428f708ff6d7"
     }
    ],
-   "size": 290131968,
-   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/img.slp",
-   "patch_size": 6629464,
-   "patch_sha256": "ec7db91d5121058d87cddd12f9c44c3655ac4ede6aeafccc2bb4943f4f444bdb"
+   "size": 289871872,
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-2/img.slp",
+   "patch_size": 6369368,
+   "patch_sha256": "562b22621c9ee95c4735a8d3129a75d4b94d114661087d3b52d13f3117654f35"
   },
   {
    "path": "texdb/gta3/gta3.dxt.dat",
@@ -288,7 +292,7 @@
     }
    ],
    "size": 188062402,
-   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/dat.slp",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-2/dat.slp",
    "patch_size": 2751198,
    "patch_sha256": "e2828aa99637b6a9f5e1415a2822280c39f79954e095c214505da8484ae60301"
   },
@@ -307,7 +311,7 @@
     }
    ],
    "size": 49848,
-   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/toc.slp",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-2/toc.slp",
    "patch_size": 736,
    "patch_sha256": "13613647662f7f235a190e709eed32f59147df2f0826077f58560bf703d06055"
   },
@@ -326,7 +330,7 @@
     }
    ],
    "size": 526080,
-   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/tmb.slp",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-2/tmb.slp",
    "patch_size": 796,
    "patch_sha256": "9f812294efffe9536af011d51d8fa86d3e3e133f4e73d7e68bf8a4dedbb6f74b"
   },
@@ -345,7 +349,7 @@
     }
    ],
    "size": 188062402,
-   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/dat.slp",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-2/dat.slp",
    "patch_size": 2751198,
    "patch_sha256": "e2828aa99637b6a9f5e1415a2822280c39f79954e095c214505da8484ae60301"
   },
@@ -364,7 +368,7 @@
     }
    ],
    "size": 49848,
-   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/toc.slp",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-2/toc.slp",
    "patch_size": 736,
    "patch_sha256": "13613647662f7f235a190e709eed32f59147df2f0826077f58560bf703d06055"
   },
@@ -383,7 +387,7 @@
     }
    ],
    "size": 526080,
-   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/tmb.slp",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-2/tmb.slp",
    "patch_size": 796,
    "patch_sha256": "9f812294efffe9536af011d51d8fa86d3e3e133f4e73d7e68bf8a4dedbb6f74b"
   },
@@ -402,7 +406,7 @@
     }
    ],
    "size": 188062402,
-   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/dat.slp",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-2/dat.slp",
    "patch_size": 2751198,
    "patch_sha256": "e2828aa99637b6a9f5e1415a2822280c39f79954e095c214505da8484ae60301"
   },
@@ -421,7 +425,7 @@
     }
    ],
    "size": 49848,
-   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/toc.slp",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-2/toc.slp",
    "patch_size": 736,
    "patch_sha256": "13613647662f7f235a190e709eed32f59147df2f0826077f58560bf703d06055"
   },
@@ -440,7 +444,7 @@
     }
    ],
    "size": 526080,
-   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/tmb.slp",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-2/tmb.slp",
    "patch_size": 796,
    "patch_sha256": "9f812294efffe9536af011d51d8fa86d3e3e133f4e73d7e68bf8a4dedbb6f74b"
   },
@@ -489,35 +493,35 @@
   {
    "path": "texdb/gta3/gta3.txt",
    "kind": "lines",
-   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/txt.slp",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-2/txt.slp",
    "patch_size": 1038,
    "patch_sha256": "0a6e94107fcb1c76625269d020c7cf4ac8078e63b703a01a0eb093d7c506d4f7"
   },
   {
    "path": "data/maps/LA/LAe.ide",
    "kind": "lines",
-   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/ide.slp",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-2/ide.slp",
    "patch_size": 947,
    "patch_sha256": "1b470e6809bd08c998025427eaf32dda56196aa585e0731c5af9928e793333f6"
   },
   {
    "path": "data/maps/LA/LAe.ipl",
    "kind": "unlines",
-   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/enex.slp",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-2/enex.slp",
    "patch_size": 139,
    "patch_sha256": "283c23275f23a16e6b84299f4927137fbffca767193a78aa8e04352d76900571"
   },
   {
    "path": "data/maps/LA/LAe.ipl",
    "kind": "lines",
-   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/ipl.slp",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-2/ipl.slp",
    "patch_size": 1695,
    "patch_sha256": "c71b27688d10e9ed7989105c1719d6ed1f9c99136f5df94d8e5e819f7b7f70ba"
   },
   {
    "path": "data/maps/occluLA.ipl",
    "kind": "unlines",
-   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-1/occlu.slp",
+   "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/alhambra-2/occlu.slp",
    "patch_size": 98,
    "patch_sha256": "25e0214c8fa82a626f74941e3bd2da58e0da44c3e8c44cedde4ce11a5c25dcd0"
   }
