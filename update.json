@@ -11,23 +11,23 @@
     {
       "path": "texdb/gta3.img",
       "kind": "bin",
-      "base_size": 283521024,
-      "base_sha256": "103902ea06b479b146d54255e7a8f949b162d790f3de81c67f6c67ea07f34a3f",
+      "base_size": 297529344,
+      "base_sha256": "9a4e48d63e675935cdb17e359cb31aacc18fc6ff105c001b6a9177236127f0e7",
       "base_alt": [
-        {
-          "size": 297529344,
-          "sha256": "9a4e48d63e675935cdb17e359cb31aacc18fc6ff105c001b6a9177236127f0e7"
-        },
         {
           "size": 297494528,
           "sha256": "c6d83688ef9d3e662be5070283b410bbc170773eb59ba66ca756b305f067d8bd"
+        },
+        {
+          "size": 297816064,
+          "sha256": "823f93733564b7a08f703ef20485afc6d35200e7306e46bd09779a3bc0f06a41"
         }
       ],
-      "size": 297816064,
-      "sha256": "823f93733564b7a08f703ef20485afc6d35200e7306e46bd09779a3bc0f06a41",
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station-v4/gta3.img.slp",
-      "patch_size": 14302284,
-      "patch_sha256": "cb3be9d3b2a15bf61f43825edb3f4a91b6f0f5a29a5d232a56a7fb529537e476"
+      "size": 283521024,
+      "sha256": "103902ea06b479b146d54255e7a8f949b162d790f3de81c67f6c67ea07f34a3f",
+      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-v4/gta3.img.slp",
+      "patch_size": 7232,
+      "patch_sha256": "394a87013adb7ac77390eda08233b2b798d5962d3d3cc9f8f9da4a499b44ac51"
     },
     {
       "path": "texdb/gta3/gta3.dxt.dat",
@@ -58,17 +58,25 @@
     },
     {
       "path": "data/maps/LA/LAs.ide",
-      "kind": "lines",
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station-v4/LAs.ide.slp",
-      "patch_size": 1366,
-      "patch_sha256": "8c345c1f1655443eabf18eed661a04051ea063ae2e90aab3ed89a3ad80f3abb6"
+      "kind": "bin",
+      "base_size": 13912,
+      "base_sha256": "fc315c9e0961b781b76438182e0082c4584ec1772ca296bab3fec18346b55174",
+      "size": 12575,
+      "sha256": "c5873baebb10ea25d1c6067f4f83316af22109722efe1f88a0e4d21e3e834164",
+      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-v4/LAs.ide.slp",
+      "patch_size": 315,
+      "patch_sha256": "9a20f1b1a1e85a23e0b7c33a9f79b5e24508a05b48f0f2cc28d4e70b88ba0239"
     },
     {
       "path": "data/maps/LA/LAs.ipl",
-      "kind": "lines",
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station-v4/LAs.ipl.slp",
-      "patch_size": 2230,
-      "patch_sha256": "fcbc0657b9d771decec7e215c455e93a1aae1bb78e2145fbfe5706de06d9a1fc"
+      "kind": "bin",
+      "base_size": 24615,
+      "base_sha256": "01ee202ab9f84c1c59678553774297003b4fe1b544c31caab2247b949fd3f2ee",
+      "size": 22414,
+      "sha256": "70d0b22da567a271ed9658675378bdbc14adda507ba59f58a280375d98d0211a",
+      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-v4/LAs.ipl.slp",
+      "patch_size": 426,
+      "patch_sha256": "9de7217b779aeaa0b3ada33238fb07099cf5c966bb76752a12a2a726ad2a5321"
     }
   ]
 }
