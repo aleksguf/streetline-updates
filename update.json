@@ -1,8 +1,8 @@
 {
-  "build": 750,
-  "version": "0.7.5",
-  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.7.5.apk",
-  "notes": "Обязательное обновление. Обновления игры теперь идут полоской внизу лаунчера, с размером загрузки; «Играть» ждёт, пока всё скачается. Клавиатура в игре поверх картинки.",
+  "build": 760,
+  "version": "0.7.6",
+  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.7.6.apk",
+  "notes": "Обязательное обновление. Экран загрузки при входе в игру. Обновления игры идут полоской внизу лаунчера, с размером загрузки; «Играть» ждёт, пока всё скачается. Клавиатура в игре поверх картинки.",
   "force": true,
   "androidkeyboard": 1,
   "files": [],
