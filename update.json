@@ -11,19 +11,23 @@
     {
       "path": "texdb/gta3.img",
       "kind": "bin",
-      "base_size": 297529344,
-      "base_sha256": "9a4e48d63e675935cdb17e359cb31aacc18fc6ff105c001b6a9177236127f0e7",
+      "base_size": 283521024,
+      "base_sha256": "103902ea06b479b146d54255e7a8f949b162d790f3de81c67f6c67ea07f34a3f",
       "base_alt": [
+        {
+          "size": 297529344,
+          "sha256": "9a4e48d63e675935cdb17e359cb31aacc18fc6ff105c001b6a9177236127f0e7"
+        },
         {
           "size": 297494528,
           "sha256": "c6d83688ef9d3e662be5070283b410bbc170773eb59ba66ca756b305f067d8bd"
         }
       ],
-      "size": 283521024,
-      "sha256": "103902ea06b479b146d54255e7a8f949b162d790f3de81c67f6c67ea07f34a3f",
-      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-station/gta3.img.slp",
-      "patch_size": 1064,
-      "patch_sha256": "f5713c7fabdd4c84c4784c73e2d1e1b23352c525cb96f0cba73eaa9753b01d4a"
+      "size": 297816064,
+      "sha256": "823f93733564b7a08f703ef20485afc6d35200e7306e46bd09779a3bc0f06a41",
+      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station-v4/gta3.img.slp",
+      "patch_size": 14302284,
+      "patch_sha256": "cb3be9d3b2a15bf61f43825edb3f4a91b6f0f5a29a5d232a56a7fb529537e476"
     },
     {
       "path": "texdb/gta3/gta3.dxt.dat",
@@ -51,6 +55,20 @@
       "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/revert-station/gta3.txt.slp",
       "patch_size": 170,
       "patch_sha256": "069663a0e907a07ad6eef37a42f8a9e3489a82dc270e693be4724e3717b680e5"
+    },
+    {
+      "path": "data/maps/LA/LAs.ide",
+      "kind": "lines",
+      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station-v4/LAs.ide.slp",
+      "patch_size": 1366,
+      "patch_sha256": "8c345c1f1655443eabf18eed661a04051ea063ae2e90aab3ed89a3ad80f3abb6"
+    },
+    {
+      "path": "data/maps/LA/LAs.ipl",
+      "kind": "lines",
+      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station-v4/LAs.ipl.slp",
+      "patch_size": 2230,
+      "patch_sha256": "fcbc0657b9d771decec7e215c455e93a1aae1bb78e2145fbfe5706de06d9a1fc"
     }
   ]
 }
