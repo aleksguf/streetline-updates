@@ -1,10 +1,51 @@
 {
-  "build": 710,
-  "version": "0.7.1",
-  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.7.1.apk",
-  "notes": "Ввод ника и пароля: поле теперь видно над клавиатурой.",
+  "build": 720,
+  "version": "0.7.2",
+  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.7.2.apk",
+  "notes": "Новый вокзал Unity Station. Дальше обновления игры приходят без нового APK - скачиваются только изменения.",
   "force": false,
   "androidkeyboard": 1,
   "files": [],
-  "delete": []
+  "delete": [],
+  "patches": [
+    {
+      "path": "texdb/gta3.img",
+      "kind": "bin",
+      "patch_size": 13977652,
+      "patch_sha256": "9d8b1cd23ec6e244300064aae7105343789fea29a48a682fe6b72edbf40147ed",
+      "base_size": 283521024,
+      "size": 297494528,
+      "sha256": "c6d83688ef9d3e662be5070283b410bbc170773eb59ba66ca756b305f067d8bd",
+      "base_sha256": "103902ea06b479b146d54255e7a8f949b162d790f3de81c67f6c67ea07f34a3f",
+      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station/gta3.img.slp"
+    },
+    {
+      "path": "texdb/gta3/gta3.dxt.dat",
+      "kind": "bin",
+      "patch_size": 36924,
+      "patch_sha256": "8bd597e896434d686125a2426e3c8ade5be44e1495f600ba91be3c49864488dd",
+      "base_size": 185311596,
+      "size": 185348492,
+      "sha256": "5362562c206e32dcb350e6db94f92ceffda9d4ba0aec52b66de695f12876893f",
+      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station/gta3.dxt.dat.slp"
+    },
+    {
+      "path": "texdb/gta3/gta3.dxt.toc",
+      "kind": "bin",
+      "patch_size": 49820,
+      "patch_sha256": "6b06e7aac3fb7b984d6be3e9347705298baff35eba212dc6dd738e76935b2e8e",
+      "base_size": 49784,
+      "size": 49792,
+      "sha256": "4d440c6d4c716d1f76a106d89119df989e80d7eda82b2cbff101fbfd959a25a5",
+      "base_sha256": "9ad37202e0b1e561a1d55043f5f63b5a3583ec8c10da6bcc040eecdd01464e22",
+      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station/gta3.dxt.toc.slp"
+    },
+    {
+      "path": "texdb/gta3/gta3.txt",
+      "kind": "lines",
+      "patch_size": 170,
+      "patch_sha256": "069663a0e907a07ad6eef37a42f8a9e3489a82dc270e693be4724e3717b680e5",
+      "url": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/patches/unity-station/gta3.txt.slp"
+    }
+  ]
 }
