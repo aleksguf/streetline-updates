@@ -1,8 +1,8 @@
 {
-  "build": 870,
-  "version": "0.8.7",
-  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.8.7.apk",
-  "notes": "Кнопки Меню, Телефон, Сумка, Магазин работают сразу после входа. Интерфейс прячется в меню паузы и на карте",
+  "build": 880,
+  "version": "0.8.8",
+  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.8.8.apk",
+  "notes": "Кнопки Меню, Телефон, Сумка, Магазин: подсказка, если сервер не ответил",
   "force": true,
   "androidkeyboard": 1,
   "files": [],
