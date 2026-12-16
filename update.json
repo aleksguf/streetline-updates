@@ -1,8 +1,8 @@
 {
-  "build": 850,
-  "version": "0.8.5",
-  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.8.5.apk",
-  "notes": "Новый интерфейс в игре (здоровье, броня, деньги, онлайн, кнопки). Лаунчер больше не показывает старые отчёты о вылете",
+  "build": 860,
+  "version": "0.8.6",
+  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.8.6.apk",
+  "notes": "Исправлен вылет игры при входе. Новый интерфейс: здоровье, броня, деньги, онлайн, кнопки",
   "force": true,
   "androidkeyboard": 1,
   "files": [],
