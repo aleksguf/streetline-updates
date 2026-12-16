@@ -1,8 +1,8 @@
 {
-  "build": 840,
-  "version": "0.8.4",
-  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.8.4.apk",
-  "notes": "Новый интерфейс в игре: здоровье и броня под радаром, деньги и онлайн справа вверху, кнопки Меню, Телефон, Сумка, Магазин",
+  "build": 850,
+  "version": "0.8.5",
+  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.8.5.apk",
+  "notes": "Новый интерфейс в игре (здоровье, броня, деньги, онлайн, кнопки). Лаунчер больше не показывает старые отчёты о вылете",
   "force": true,
   "androidkeyboard": 1,
   "files": [],
