@@ -1,8 +1,8 @@
 {
-  "build": 860,
-  "version": "0.8.6",
-  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.8.6.apk",
-  "notes": "Исправлен вылет игры при входе. Новый интерфейс: здоровье, броня, деньги, онлайн, кнопки",
+  "build": 870,
+  "version": "0.8.7",
+  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.8.7.apk",
+  "notes": "Кнопки Меню, Телефон, Сумка, Магазин работают сразу после входа. Интерфейс прячется в меню паузы и на карте",
   "force": true,
   "androidkeyboard": 1,
   "files": [],
