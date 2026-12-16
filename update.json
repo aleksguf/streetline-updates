@@ -1,8 +1,8 @@
 {
-  "build": 880,
-  "version": "0.8.8",
-  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.8.8.apk",
-  "notes": "Кнопки Меню, Телефон, Сумка, Магазин: подсказка, если сервер не ответил",
+  "build": 890,
+  "version": "0.8.9",
+  "apk": "https://raw.githubusercontent.com/aleksguf/streetline-updates/main/apk/Streetline_0.8.9.apk",
+  "notes": "Кнопки Меню, Телефон, Сумка, Магазин: новый способ связи с сервером",
   "force": true,
   "androidkeyboard": 1,
   "files": [],
